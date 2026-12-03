@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cat.daynacci.daynacci",
+      "sha256_cert_fingerprints": ["B4:85:ED:51:7C:3D:C6:A2:41:3C:F4:50:AB:62:C9:AA:6D:6E:96:E7:51:36:F4:BA:FE:13:77:77:C5:FB:96:CC"]
+    }
+  }
+]

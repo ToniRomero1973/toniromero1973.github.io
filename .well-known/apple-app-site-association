@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["2A6A32ARH6.cat.daynacci.proves", "2A6A32ARH6.cat.daynacci.daynacci"],
+        "components": [
+          { "/": "/DayNacci/*", "?": { "unir": "?*" }, "comment": "invitacions a lligues i reptes" }
+        ]
+      }
+    ]
+  }
+}
